@@ -1,0 +1,45 @@
+# Dependencies and build output
+backend/node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Runtime state and local configuration
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env.*.local
+!frontend/.env.example
+backend/var/
+backend/data/
+*.sqlite
+*.sqlite-*
+*.db
+
+# Logs, diagnostics, generated files
+*.log
+coverage/
+playwright-report/
+test-results/
+output/
+artifacts/
+.playwright-cli/
+
+# Local tools
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local assistant instructions, historical delivery material, and test output
+frontend/AGENTS.md
+frontend/CLAUDE.md
+frontend/DESIGN-SYSTEM.md
+frontend/INTEGRATION_GUIDE.md
+frontend/app/product/[[]mpn[]]/.cursorignore
+frontend/deployment/
+frontend/tests/screenshots/
+frontend/tests/legal-content.test.mjs
+frontend/.github/
+frontend/public/test-product.html

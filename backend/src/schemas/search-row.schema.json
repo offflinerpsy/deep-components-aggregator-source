@@ -1,0 +1,167 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SearchRow",
+  "type": "object",
+  "required": [
+    "mpn",
+    "title",
+    "manufacturer",
+    "regions",
+    "product_url",
+    "source"
+  ],
+  "properties": {
+    "mpn": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "manufacturer": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "description_short": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 200
+    },
+    "package": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 64
+    },
+    "packaging": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 64
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "RU",
+          "EU",
+          "US",
+          "ASIA",
+          "GLOBAL"
+        ]
+      },
+      "minItems": 0
+    },
+    "stock": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "min_price": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "min_price_rub": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "min_currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "RUB",
+        "USD",
+        "EUR",
+        "GBP",
+        "PLN",
+        null
+      ]
+    },
+    "image_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "product_url": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "mouser",
+        "digikey",
+        "tme",
+        "farnell",
+        "chipdip",
+        "promelec",
+        "compel",
+        "electronshik",
+        "elitan",
+        "oemstrade"
+      ]
+    },
+    "price_breaks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "qty",
+          "price",
+          "currency"
+        ],
+        "properties": {
+          "qty": {
+            "type": [
+              "number",
+              "integer"
+            ],
+            "minimum": 1
+          },
+          "price": {
+            "type": "number",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "EUR",
+              "GBP",
+              "PLN",
+              "RUB"
+            ]
+          },
+          "price_rub": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

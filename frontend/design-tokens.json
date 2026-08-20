@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Components Aggregator Design Tokens",
+  "version": "1.0.0",
+  
+  "colors": {
+    "light": {
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.145 0 0)",
+      "card": "oklch(1 0 0)",
+      "card-foreground": "oklch(0.145 0 0)",
+      "primary": "oklch(0.205 0 0)",
+      "primary-foreground": "oklch(0.985 0 0)",
+      "secondary": "oklch(0.97 0 0)",
+      "secondary-foreground": "oklch(0.205 0 0)",
+      "muted": "oklch(0.97 0 0)",
+      "muted-foreground": "oklch(0.556 0 0)",
+      "accent": "oklch(0.97 0 0)",
+      "accent-foreground": "oklch(0.205 0 0)",
+      "destructive": "oklch(0.577 0.245 27.325)",
+      "border": "oklch(0.922 0 0)",
+      "input": "oklch(0.922 0 0)",
+      "ring": "oklch(0.708 0 0)"
+    },
+    "dark": {
+      "background": "oklch(0.145 0 0)",
+      "foreground": "oklch(0.985 0 0)",
+      "card": "oklch(0.145 0 0)",
+      "card-foreground": "oklch(0.985 0 0)",
+      "primary": "oklch(0.985 0 0)",
+      "primary-foreground": "oklch(0.205 0 0)",
+      "secondary": "oklch(0.269 0 0)",
+      "secondary-foreground": "oklch(0.985 0 0)",
+      "muted": "oklch(0.269 0 0)",
+      "muted-foreground": "oklch(0.708 0 0)",
+      "accent": "oklch(0.269 0 0)",
+      "accent-foreground": "oklch(0.985 0 0)",
+      "destructive": "oklch(0.396 0.141 25.723)",
+      "border": "oklch(0.269 0 0)",
+      "input": "oklch(0.269 0 0)",
+      "ring": "oklch(0.439 0 0)"
+    },
+    "brand": {
+      "blue": "#3b82f6",
+      "purple": "#667eea",
+      "gradient-start": "#667eea",
+      "gradient-end": "#764ba2"
+    }
+  },
+  
+  "typography": {
+    "font-family": "Roboto, sans-serif",
+    "font-sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem"
+    }
+  },
+  
+  "spacing": {
+    "unit": "0.25rem",
+    "scale": [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24]
+  },
+  
+  "radius": {
+    "base": "0.625rem",
+    "sm": "calc(0.625rem - 4px)",
+    "md": "calc(0.625rem - 2px)",
+    "lg": "0.625rem",
+    "xl": "calc(0.625rem + 4px)",
+    "full": "9999px"
+  },
+  
+  "shadows": {
+    "sm": "0 1px 3px 0 rgba(0, 0, 0, 0.1)",
+    "md": "0 4px 12px 0 rgba(0, 0, 0, 0.15)",
+    "lg": "0 6px 16px rgba(59, 130, 246, 0.3)"
+  },
+  
+  "transitions": {
+    "fast": "150ms",
+    "normal": "300ms",
+    "slow": "500ms",
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px"
+  },
+  
+  "components": {
+    "glass": {
+      "background-light": "#ffffff",
+      "background-dark": "#1f2937",
+      "border-light": "#e5e7eb",
+      "border-dark": "#374151"
+    },
+    "glass-card": {
+      "hover-shadow": "0 4px 12px 0 rgba(0, 0, 0, 0.15)",
+      "hover-transform": "translateY(-2px)"
+    },
+    "search-box": {
+      "border-color": "#3b82f6",
+      "border-width": "0.3em",
+      "border-radius": "2.5em",
+      "expanded-width": "18em"
+    }
+  }
+}

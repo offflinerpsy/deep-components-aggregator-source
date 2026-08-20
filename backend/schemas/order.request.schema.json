@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://deep-agg.com/schemas/order.request.json",
+  "title": "Order Request Schema",
+  "description": "JSON Schema for POST /api/order request validation",
+  "type": "object",
+  "required": ["customer", "item"],
+  "additionalProperties": false,
+  "properties": {
+    "customer": {
+      "type": "object",
+      "required": ["name", "contact"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 128,
+          "description": "Customer full name or company name"
+        },
+        "contact": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "email": {
+              "type": "string",
+              "format": "email",
+              "description": "Email address in RFC 5322 format"
+            },
+            "phone": {
+              "type": "string",
+              "pattern": "^\\+[1-9]\\d{1,14}$",
+              "description": "Phone number in E.164 format (e.g., +79161234567)"
+            },
+            "telegram": {
+              "type": "string",
+              "pattern": "^@[a-zA-Z0-9_]{5,32}$",
+              "description": "Telegram username starting with @ (e.g., @username)"
+            }
+          },
+          "description": "At least one contact method is required"
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["mpn", "manufacturer", "qty"],
+      "additionalProperties": false,
+      "properties": {
+        "mpn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "Manufacturer Part Number"
+        },
+        "manufacturer": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "Manufacturer name"
+        },
+        "qty": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Quantity to order"
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "comment": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Optional customer comment"
+        },
+        "consent_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "Version of the standalone personal-data consent accepted by the customer"
+        },
+        "consent_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC timestamp when the standalone personal-data consent was accepted"
+        }
+      },
+      "description": "Optional metadata"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=Deep Components Aggregator API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=deepagg
+Group=deepagg
+WorkingDirectory=/opt/deep-components-aggregator/backend
+EnvironmentFile=/etc/deep-components-aggregator/backend.env
+ExecStart=/usr/bin/node /opt/deep-components-aggregator/backend/server.js
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=90
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/deep-components-aggregator /var/log/deep-components-aggregator /opt/deep-components-aggregator/backend/.adminjs
+UMask=0077
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

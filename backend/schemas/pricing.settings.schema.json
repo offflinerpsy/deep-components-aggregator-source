@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PricingSettings",
+  "type": "object",
+  "properties": {
+    "markup_percentage": {
+      "type": "number",
+      "minimum": -99,
+      "maximum": 1000,
+      "description": "Signed whole percentage (e.g., 20 for +20%, -20 for -20%)"
+    },
+    "pricing_currency": {
+      "type": "string",
+      "enum": ["USD", "EUR"],
+      "description": "Official CBR currency used as the calculation base"
+    }
+  },
+  "required": ["markup_percentage"],
+  "additionalProperties": false
+}

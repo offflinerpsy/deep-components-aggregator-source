@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://deep-agg.com/schemas/auth.register.json",
+  "title": "User Registration Schema",
+  "description": "JSON Schema for POST /auth/register request validation",
+  "type": "object",
+  "required": ["email", "password", "confirmPassword"],
+  "additionalProperties": false,
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email",
+      "minLength": 5,
+      "maxLength": 128,
+      "description": "User email address (RFC 5322 format)"
+    },
+    "password": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128,
+      "description": "Password (minimum 8 characters)"
+    },
+    "confirmPassword": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128,
+      "description": "Password confirmation (must match password)"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128,
+      "description": "Optional display name"
+    },
+    "consent_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "description": "Accepted privacy-consent version"
+    },
+    "consent_at": {
+      "type": "string",
+      "format": "date-time",
+      "maxLength": 64,
+      "description": "ISO-8601 consent timestamp"
+    }
+  }
+}
