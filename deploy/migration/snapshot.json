@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "created_utc": "2026-09-04T07:30:20Z",
+  "platform": "ubuntu-22.04-linux-x86_64",
+  "node_version": "v22.23.2",
+  "revisions": {
+    "backend": "nvidia-category-discovery-20260820-r2",
+    "frontend": "nvidia-category-discovery-20260820"
+  },
+  "asset": "deep-agg-full-site.tar.gz.gpg",
+  "sha256": "fef160862bd1ac0ae99f31b1d3f4996dfee592883238700bb10ab722cf9777b5",
+  "bytes": 395517353,
+  "file_count": 74790,
+  "database_count": 7,
+  "url": "https://github.com/offflinerpsy/deep-components-aggregator-source/releases/download/full-site-2026-09-04/deep-agg-full-site.tar.gz.gpg"
+}

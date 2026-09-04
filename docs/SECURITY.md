@@ -2,7 +2,7 @@
 
 ## English
 
-This is a public source-code repository, not a production export. It contains no credentials, certificates, SSH keys, database files, supplier-response cache, user data, diagnostics, screenshots, logs, or rollback archives.
+The Git tree contains source and restore tooling, not plaintext production credentials or databases. The full-site release is a GnuPG AES-256 encrypted archive with integrity protection. Its randomly generated recovery key is delivered separately, never stored in GitHub. The decrypted snapshot is confidential: it contains working credentials, customer data and original host configuration.
 
 ### Operator responsibilities
 
@@ -23,7 +23,7 @@ The public visibility of this repository does not grant a software license. See 
 
 ## Русский
 
-Это публичный репозиторий исходного кода, а не экспорт production-среды. В нём нет учётных данных, сертификатов, SSH-ключей, файлов БД, кэша ответов поставщика, пользовательских данных, диагностики, скриншотов, логов или rollback-архивов.
+В дереве Git находятся исходники и средства восстановления, но нет незашифрованных рабочих ключей и баз. Полный снимок приложен к релизу как архив GnuPG с шифрованием AES-256 и проверкой целостности. Случайный ключ восстановления передаётся отдельно, не через GitHub. Расшифрованный снимок конфиденциален: он содержит рабочие ключи, клиентские данные и исходную конфигурацию сервера.
 
 ### Ответственность оператора
 

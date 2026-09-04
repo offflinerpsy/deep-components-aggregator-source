@@ -16,6 +16,13 @@ backend/data/
 *.sqlite
 *.sqlite-*
 *.db
+*.key
+*.pem
+*.p12
+*.pfx
+*.gpg
+*.tar.gz
+__pycache__/
 
 # Logs, diagnostics, generated files
 *.log
